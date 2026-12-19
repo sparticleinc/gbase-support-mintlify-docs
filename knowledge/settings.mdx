@@ -10,7 +10,7 @@ import { KnowledgeChatbot } from "/snippets/knowledge-chatbot.jsx";
 
 左サイドバーの「設定」をクリックすると、設定画面が表示されます。画面左の設定メニューから、項目を切り替えます。
 
-<Frame caption="設定画面">
+<Frame caption="設定画面（アカウント）">
   <img src="/images/knowledge/16-settings.png" alt="設定画面" />
 </Frame>
 
@@ -61,6 +61,11 @@ import { KnowledgeChatbot } from "/snippets/knowledge-chatbot.jsx";
 
 * 各項目は「編集」で修正、「削除」で削除できます。編集して保存した項目は「確認済み」になり、AI が自動で書き換えなくなります。
 * 「自動で学習する」をオフにすると、AI による更新が止まります（これまでの内容は残ります）。
+* AI が推定した項目には「AI 推定」と表示されます。「根拠」で、推定のもとになった情報を確認できます。
+
+<Frame caption="個人メモリー">
+  <img src="/images/knowledge/settings-memory.png" alt="個人メモリー" />
+</Frame>
 
 <Note>
 個人メモリーはあなた専用で、他のメンバーには共有されません。
@@ -68,7 +73,11 @@ import { KnowledgeChatbot } from "/snippets/knowledge-chatbot.jsx";
 
 ### 5. セキュリティ
 
-「セキュリティ」の「パスワード」欄で「リセット」をクリックすると、ログインパスワードを変更できます。
+<Frame caption="セキュリティ">
+  <img src="/images/knowledge/settings-security.png" alt="セキュリティ" />
+</Frame>
+
+「セキュリティ」の「パスワード」欄で「パスワードを更新」をクリックすると、ログインパスワードを変更できます。
 
 「多要素認証（MFA）」をオンにすると、ログインのたびにメールで届く認証コードの入力が必要になり、パスワードが第三者に知られた場合でも不正ログインを防げます。オンにする際は、画面の案内に従って認証コードを入力してください。
 
