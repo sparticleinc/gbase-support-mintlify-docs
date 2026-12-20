@@ -8,7 +8,7 @@ on:
 
 env:
   TARGET_AUTHOR_NAME: "shuiro"
-  TARGET_AUTHOR_EMAIL: "<shuirong1997@icloud.com>"
+  TARGET_AUTHOR_EMAIL: "shuirong1997@icloud.com"
 
 jobs:
   update-author-info:
