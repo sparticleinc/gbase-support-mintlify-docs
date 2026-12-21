@@ -1,7 +1,9 @@
 ### GBase Knowledge Doc 
-网站：gbaseknowledge.mintlify.app
-文档仓库在另一个 support@sparticle.com 的Github账户上，两步认证绑定在shuirong的手机上。
 
+### 注意
+1. Cludflare 那边对 docs.gbase.ai 配置的DNS指向了 vercel-dns，这没问题，因为 Mintlify 官方背后在使用 vercel
+2. 另一个三方域名：gbaseknowledge.mintlify.app
+3. 当前文档的 Mintlify 数据在另一个 support@sparticle.com 的Github账户上，两步认证绑定在shuirong的手机上？？
 
 # GBase docs
 
@@ -36,4 +38,3 @@ Install our Github App to auto propagate changes from your repo to your deployme
 
 - Mintlify dev isn't running - Run `mintlify install` it'll re-install dependencies.
 - Page loads as a 404 - Make sure you are running in a folder with `docs.json`
-
