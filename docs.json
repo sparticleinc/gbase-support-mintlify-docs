@@ -135,6 +135,9 @@
       "href": "https://admin.gbase.ai"
     }
   },
+  "metadata": {
+    "timestamp": true
+  },
   "footer": {
     "socials": {
       "github": "https://github.com/sparticleinc"
